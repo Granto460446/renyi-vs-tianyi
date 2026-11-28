@@ -1,7 +1,7 @@
 (() => {
   'use strict';
 
-  const VERSION = '1.0.2';
+  const VERSION = '2.0';
   const VISITOR_KEY = 'ryztty.anonymousVisitor.v1';
   const DEBOUNCE_MS = 2000;
   const providers = new Set(['quark', 'baidu', 'pan123']);
